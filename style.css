@@ -1,0 +1,148 @@
+@font-face {
+  font-family: Jersey; 
+  src: url(Jersey10-Regular.ttf);
+}
+
+body {
+    font-family: Jersey;
+    background-color: #ffc5db;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100svh;
+    overflow: hidden;
+}
+
+.title {
+    font-size: 96px;
+    margin: 32px 0px 128px 0px;
+    text-align: center;
+    animation: titleMove 2s ease-in-out alternate infinite;
+}
+
+.end-title {
+    font-size: 96px;
+    margin: 32px 0px 128px 0px;
+    text-align: center;
+    animation: titleMove 0.5s ease-in-out alternate infinite;
+}
+
+#letter-container {
+    z-index: 2;
+}
+
+.disabled {
+    pointer-events: none;
+}
+
+.letter {
+    animation: titleMove 1s ease-in-out alternate infinite;
+    font-size: 48px;
+    text-align: center;
+    align-items: center;
+}
+
+.letter img {
+    width: 80%;
+    transition: opacity 1s ease-in;
+    object-fit: contain;
+}
+
+.letter h1 {
+    opacity: 1;
+    transition: opacity 0.2s ease-in;
+}
+
+.container {
+    position: absolute;
+    padding: 32px;
+    max-width: 60%;
+    min-width: 60%;
+    display: flex;
+    flex-direction: column;
+    transition: opacity 0.5s ease-in;
+}
+
+.border {
+    border: #000 solid 1vw;
+    border-radius: 2vw;
+    background-color: #fff;
+}
+
+.interaction-container {
+    position: absolute;
+    padding: 32px;
+    bottom: -280px;
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+    row-gap: 32px;
+}
+
+.interaction-container p {
+    font-size: 64px;
+    margin: 0;
+}
+
+.button-container {
+    display: flex;
+    justify-content: space-around;
+}
+
+button {
+    font-family: Jersey;
+    color: #614550;
+    background-color: #ffc5db;
+    border: #614550 solid 0.5vw;
+    border-radius: 2vw;
+    padding: 32px 48px 32px 48px;
+    font-size: 48px;
+    width: 208px;
+}
+
+button:active {
+  transform: scale(0.9);
+}
+
+.hidden {
+    opacity: 0 !important;
+}
+
+.heart {
+  position: absolute;
+  overflow: hidden;
+  opacity: 1;
+  top: 0;
+  font-size: 4rem;
+  animation: heart-fall linear 3s infinite;
+  transition: opacity 0.5s ease-out;
+}
+
+@keyframes heart-fall {
+  0% {
+    transform: translateY(-100%) rotate(0);
+  }
+  100% {
+    transform: translateY(100vh) rotate(180deg);
+  }
+}
+
+@keyframes titleMove {
+  from {
+    transform: translateY(0px);
+    }
+  to {
+    transform: translateY(32px);
+    }
+}
+
+@keyframes test {
+    0% {
+        display: flex;
+    }
+    100% {
+        opacity: 0;
+        display: none;
+    }
+}
